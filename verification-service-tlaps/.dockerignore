@@ -1,0 +1,7 @@
+# Only the verification tools are needed to build the sandbox images.
+*
+!tools/tla2tools.jar
+!tools/CommunityModules-deps.jar
+!tools/tlaps/
+!tools/apalache/lib/apalache.jar
+!tools/tlapm/

@@ -1,0 +1,596 @@
+[
+ {
+  "model": "specifications/Bakery-Boulangerie/Bakery.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 182 proof obligations proved.",
+  "obligations": 182,
+  "duration_s": 49.63797
+ },
+ {
+  "model": "specifications/Bakery-Boulangerie/Boulanger.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 245 proof obligations proved.",
+  "obligations": 245,
+  "duration_s": 70.496638
+ },
+ {
+  "model": "specifications/CigaretteSmokers/CigaretteSmokers_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 243 proof obligations proved.",
+  "obligations": 243,
+  "duration_s": 9.434578
+ },
+ {
+  "model": "specifications/CoffeeCan/CoffeeCan_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 119 proof obligations proved.",
+  "obligations": 119,
+  "duration_s": 1.561519
+ },
+ {
+  "model": "specifications/DieHard/DieHard_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 89 proof obligations proved.",
+  "obligations": 89,
+  "duration_s": 0.946199
+ },
+ {
+  "model": "specifications/DiningPhilosophers/DiningPhilosophers_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 611 proof obligations proved.",
+  "obligations": 611,
+  "duration_s": 24.279513
+ },
+ {
+  "model": "specifications/FiniteMonotonic/CRDT_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 291 proof obligations proved.",
+  "obligations": 291,
+  "duration_s": 11.991564
+ },
+ {
+  "model": "specifications/KeyValueStore/KeyValueStore_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 28 proof obligations proved.",
+  "obligations": 28,
+  "duration_s": 1.637188
+ },
+ {
+  "model": "specifications/LearnProofs/AddTwo.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 18 proof obligations proved.",
+  "obligations": 18,
+  "duration_s": 0.562749
+ },
+ {
+  "model": "specifications/LearnProofs/FindHighest.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 45 proof obligations proved.",
+  "obligations": 45,
+  "duration_s": 0.694209
+ },
+ {
+  "model": "specifications/LoopInvariance/BinarySearch.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 176 proof obligations proved.",
+  "obligations": 176,
+  "duration_s": 1.743357
+ },
+ {
+  "model": "specifications/Majority/MajorityProof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 99 proof obligations proved.",
+  "obligations": 99,
+  "duration_s": 3.656555
+ },
+ {
+  "model": "specifications/MisraReachability/ParReachProofs.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 52 proof obligations proved.",
+  "obligations": 52,
+  "duration_s": 1.610626
+ },
+ {
+  "model": "specifications/MisraReachability/ReachabilityProofs.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 65 proof obligations proved.",
+  "obligations": 65,
+  "duration_s": 1.380626
+ },
+ {
+  "model": "specifications/MisraReachability/ReachableProofs.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 73 proof obligations proved.",
+  "obligations": 73,
+  "duration_s": 1.110493
+ },
+ {
+  "model": "specifications/MissionariesAndCannibals/MissionariesAndCannibals_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 39 proof obligations proved.",
+  "obligations": 39,
+  "duration_s": 0.731347
+ },
+ {
+  "model": "specifications/Paxos/Consensus.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 25 proof obligations proved.",
+  "obligations": 25,
+  "duration_s": 1.243205
+ },
+ {
+  "model": "specifications/Paxos/Voting.tla",
+  "expected": "incomplete",
+  "status": "failed",
+  "ok": true,
+  "summary": "The proof is incomplete: 8 missing proof step(s).",
+  "obligations": 7,
+  "duration_s": 0.931498
+ },
+ {
+  "model": "specifications/PaxosHowToWinATuringAward/Consensus.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 12 proof obligations proved.",
+  "obligations": 12,
+  "duration_s": 0.942993
+ },
+ {
+  "model": "specifications/PaxosHowToWinATuringAward/Voting.tla",
+  "expected": "incomplete",
+  "status": "failed",
+  "ok": true,
+  "summary": "The proof is incomplete: 7 missing proof step(s).",
+  "obligations": 9,
+  "duration_s": 0.838784
+ },
+ {
+  "model": "specifications/PaxosHowToWinATuringAward/Voting_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 119 proof obligations proved.",
+  "obligations": 119,
+  "duration_s": 4.993884
+ },
+ {
+  "model": "specifications/ReadersWriters/ReadersWriters_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 193 proof obligations proved.",
+  "obligations": 193,
+  "duration_s": 8.864888
+ },
+ {
+  "model": "specifications/SpanningTree/SpanTree_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 35 proof obligations proved.",
+  "obligations": 35,
+  "duration_s": 0.727231
+ },
+ {
+  "model": "specifications/SpecificationRefinement/good_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 19 proof obligations proved.",
+  "obligations": 19,
+  "duration_s": 0.687225
+ },
+ {
+  "model": "specifications/SpecifyingSystems/AsynchronousInterface/AsynchInterface_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 6 proof obligations proved.",
+  "obligations": 6,
+  "duration_s": 0.487303
+ },
+ {
+  "model": "specifications/SpecifyingSystems/AsynchronousInterface/Channel_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 6 proof obligations proved.",
+  "obligations": 6,
+  "duration_s": 0.486908
+ },
+ {
+  "model": "specifications/SpecifyingSystems/CachingMemory/InternalMemory_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 52 proof obligations proved.",
+  "obligations": 52,
+  "duration_s": 0.936051
+ },
+ {
+  "model": "specifications/SpecifyingSystems/Composing/Channel_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 6 proof obligations proved.",
+  "obligations": 6,
+  "duration_s": 0.516673
+ },
+ {
+  "model": "specifications/SpecifyingSystems/Composing/HourClock_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 6 proof obligations proved.",
+  "obligations": 6,
+  "duration_s": 0.489063
+ },
+ {
+  "model": "specifications/SpecifyingSystems/Composing/InternalMemory_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 52 proof obligations proved.",
+  "obligations": 52,
+  "duration_s": 0.945148
+ },
+ {
+  "model": "specifications/SpecifyingSystems/FIFO/Channel_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 6 proof obligations proved.",
+  "obligations": 6,
+  "duration_s": 0.490886
+ },
+ {
+  "model": "specifications/SpecifyingSystems/FIFO/InnerFIFO_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 22 proof obligations proved.",
+  "obligations": 22,
+  "duration_s": 0.689413
+ },
+ {
+  "model": "specifications/SpecifyingSystems/HourClock/HourClock_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 6 proof obligations proved.",
+  "obligations": 6,
+  "duration_s": 0.49041
+ },
+ {
+  "model": "specifications/SpecifyingSystems/Liveness/HourClock_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 6 proof obligations proved.",
+  "obligations": 6,
+  "duration_s": 0.428842
+ },
+ {
+  "model": "specifications/SpecifyingSystems/Liveness/InternalMemory_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 52 proof obligations proved.",
+  "obligations": 52,
+  "duration_s": 0.89354
+ },
+ {
+  "model": "specifications/SpecifyingSystems/RealTime/HourClock_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 6 proof obligations proved.",
+  "obligations": 6,
+  "duration_s": 0.458618
+ },
+ {
+  "model": "specifications/SpecifyingSystems/RealTime/InternalMemory_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 52 proof obligations proved.",
+  "obligations": 52,
+  "duration_s": 0.995294
+ },
+ {
+  "model": "specifications/SpecifyingSystems/TLC/AlternatingBit_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 44 proof obligations proved.",
+  "obligations": 44,
+  "duration_s": 26.054041
+ },
+ {
+  "model": "specifications/TeachingConcurrency/Simple.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 35 proof obligations proved.",
+  "obligations": 35,
+  "duration_s": 0.780224
+ },
+ {
+  "model": "specifications/TeachingConcurrency/SimpleRegular.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 37 proof obligations proved.",
+  "obligations": 37,
+  "duration_s": 1.032177
+ },
+ {
+  "model": "specifications/TeachingConcurrency/SimpleRegular_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 52 proof obligations proved.",
+  "obligations": 52,
+  "duration_s": 0.829525
+ },
+ {
+  "model": "specifications/TeachingConcurrency/Simple_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 22 proof obligations proved.",
+  "obligations": 22,
+  "duration_s": 0.636441
+ },
+ {
+  "model": "specifications/TwoPhase/TwoPhase.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 20 proof obligations proved.",
+  "obligations": 20,
+  "duration_s": 0.607892
+ },
+ {
+  "model": "specifications/TwoPhase/TwoPhase_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 20 proof obligations proved.",
+  "obligations": 20,
+  "duration_s": 0.541851
+ },
+ {
+  "model": "specifications/allocator/SchedulingAllocator_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 288 proof obligations proved.",
+  "obligations": 288,
+  "duration_s": 46.134582
+ },
+ {
+  "model": "specifications/allocator/SimpleAllocator_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 94 proof obligations proved.",
+  "obligations": 94,
+  "duration_s": 26.306528
+ },
+ {
+  "model": "specifications/bcastByz/bcastByz.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 807 proof obligations proved.",
+  "obligations": 807,
+  "duration_s": 101.249284
+ },
+ {
+  "model": "specifications/byihive/VoucherLifeCycle_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 6 proof obligations proved.",
+  "obligations": 6,
+  "duration_s": 0.480602
+ },
+ {
+  "model": "specifications/byzpaxos/Consensus.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 31 proof obligations proved.",
+  "obligations": 31,
+  "duration_s": 1.295352
+ },
+ {
+  "model": "specifications/byzpaxos/PConProof.tla",
+  "expected": "incomplete",
+  "status": "failed",
+  "ok": true,
+  "summary": "The proof is incomplete: 4 missing proof step(s).",
+  "obligations": 10,
+  "duration_s": 2.23972
+ },
+ {
+  "model": "specifications/byzpaxos/VoteProof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 809 proof obligations proved.",
+  "obligations": 809,
+  "duration_s": 71.550011
+ },
+ {
+  "model": "specifications/ewd687a/EWD687a_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 407 proof obligations proved.",
+  "obligations": 407,
+  "duration_s": 40.621101
+ },
+ {
+  "model": "specifications/ewd840/EWD840_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 226 proof obligations proved.",
+  "obligations": 226,
+  "duration_s": 3.66552
+ },
+ {
+  "model": "specifications/ewd840/SyncTerminationDetection_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 32 proof obligations proved.",
+  "obligations": 32,
+  "duration_s": 0.526904
+ },
+ {
+  "model": "specifications/ewd998/AsyncTerminationDetection_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 33 proof obligations proved.",
+  "obligations": 33,
+  "duration_s": 0.631136
+ },
+ {
+  "model": "specifications/glowingRaccoon/clean_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 129 proof obligations proved.",
+  "obligations": 129,
+  "duration_s": 1.237922
+ },
+ {
+  "model": "specifications/glowingRaccoon/stages_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 43 proof obligations proved.",
+  "obligations": 43,
+  "duration_s": 0.826704
+ },
+ {
+  "model": "specifications/lamport_mutex/LamportMutex_proofs.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 750 proof obligations proved.",
+  "obligations": 750,
+  "duration_s": 78.053444
+ },
+ {
+  "model": "specifications/locks_auxiliary_vars/Lock.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 29 proof obligations proved.",
+  "obligations": 29,
+  "duration_s": 0.645487
+ },
+ {
+  "model": "specifications/locks_auxiliary_vars/LockHS.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 279 proof obligations proved.",
+  "obligations": 279,
+  "duration_s": 29.326889
+ },
+ {
+  "model": "specifications/locks_auxiliary_vars/Peterson.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 65 proof obligations proved.",
+  "obligations": 65,
+  "duration_s": 55.093357
+ },
+ {
+  "model": "specifications/spanning/spanning_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 114 proof obligations proved.",
+  "obligations": 114,
+  "duration_s": 1.638341
+ },
+ {
+  "model": "specifications/sums_even/sums_even.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 21 proof obligations proved.",
+  "obligations": 21,
+  "duration_s": 0.501386
+ },
+ {
+  "model": "specifications/transaction_commit/PaxosCommit_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 443 proof obligations proved.",
+  "obligations": 443,
+  "duration_s": 87.779005
+ },
+ {
+  "model": "specifications/transaction_commit/TCommit_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 16 proof obligations proved.",
+  "obligations": 16,
+  "duration_s": 0.613317
+ },
+ {
+  "model": "specifications/transaction_commit/TwoPhase_proof.tla",
+  "expected": "proved",
+  "status": "passed",
+  "ok": true,
+  "summary": "All 67 proof obligations proved.",
+  "obligations": 67,
+  "duration_s": 2.64536
+ }
+]

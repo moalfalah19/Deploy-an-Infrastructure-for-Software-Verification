@@ -1,0 +1,370 @@
+[
+ {
+  "model": "specifications/CigaretteSmokers/APCigaretteSmokers.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 5.977491
+ },
+ {
+  "model": "specifications/CoffeeCan/APCoffeeCan.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 5.007007
+ },
+ {
+  "model": "specifications/DieHard/APDieHarder.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 10.936332
+ },
+ {
+  "model": "specifications/DiningPhilosophers/APDiningPhilosophers.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 26.74923
+ },
+ {
+  "model": "specifications/Disruptor/APDisruptor_MPMC.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 11.74793
+ },
+ {
+  "model": "specifications/Disruptor/APDisruptor_SPMC.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 7.825866
+ },
+ {
+  "model": "specifications/EinsteinRiddle/Einstein.cfg",
+  "expected": "safety failure",
+  "status": "failed",
+  "ok": true,
+  "summary": "Invariant FindSolution is violated after 0 steps",
+  "duration_s": 8.796524
+ },
+ {
+  "model": "specifications/FiniteMonotonic/APCRDT.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 37.355691
+ },
+ {
+  "model": "specifications/FiniteMonotonic/APReplicatedLog.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 6.402449
+ },
+ {
+  "model": "specifications/FlashProtocol/APFlashWithMutex.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 179.084132
+ },
+ {
+  "model": "specifications/GermanProtocol/APGermanCMPWithMutex.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 6.716822
+ },
+ {
+  "model": "specifications/GermanProtocol/APGermanControl.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 5.982109
+ },
+ {
+  "model": "specifications/GermanProtocol/APGermanData.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 9.784235
+ },
+ {
+  "model": "specifications/MisraReachability/APParReach.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 7.657911
+ },
+ {
+  "model": "specifications/MissionariesAndCannibals/APMissionariesAndCannibals.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 5.776092
+ },
+ {
+  "model": "specifications/Moving_Cat_Puzzle/APCat.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 4.508772
+ },
+ {
+  "model": "specifications/ReadersWriters/APReadersWriters.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 6.456659
+ },
+ {
+  "model": "specifications/SpanningTree/APSpanTree.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps. All executions are shorter than that.",
+  "duration_s": 5.291623
+ },
+ {
+  "model": "specifications/SpecifyingSystems/AsynchronousInterface/APAsynchInterface.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 3.621789
+ },
+ {
+  "model": "specifications/SpecifyingSystems/AsynchronousInterface/APChannel.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 3.915872
+ },
+ {
+  "model": "specifications/SpecifyingSystems/Composing/APChannel.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 4.071298
+ },
+ {
+  "model": "specifications/SpecifyingSystems/Composing/APHourClock.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 3.497145
+ },
+ {
+  "model": "specifications/SpecifyingSystems/FIFO/APChannel.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 4.203932
+ },
+ {
+  "model": "specifications/SpecifyingSystems/FIFO/APInnerFIFO.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 5.307569
+ },
+ {
+  "model": "specifications/SpecifyingSystems/FIFO/APInnerFIFOInstanced.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 5.452732
+ },
+ {
+  "model": "specifications/SpecifyingSystems/FIFO/APMCInnerFIFO.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 5.265735
+ },
+ {
+  "model": "specifications/SpecifyingSystems/HourClock/APHourClock.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 3.565287
+ },
+ {
+  "model": "specifications/SpecifyingSystems/HourClock/APHourClock2.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 3.48188
+ },
+ {
+  "model": "specifications/SpecifyingSystems/Liveness/APHourClock.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 3.173847
+ },
+ {
+  "model": "specifications/SpecifyingSystems/Liveness/APLiveHourClock.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 3.573337
+ },
+ {
+  "model": "specifications/acp/APACP_SB.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 11.68761
+ },
+ {
+  "model": "specifications/barriers/APBarrier.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 5.840141
+ },
+ {
+  "model": "specifications/bcastFolklore/APbcastFolklore.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 10.091902
+ },
+ {
+  "model": "specifications/bosco/APbosco.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 64.347074
+ },
+ {
+  "model": "specifications/c1cs/APc1cs.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 12.706312
+ },
+ {
+  "model": "specifications/chang_roberts/APChangRoberts.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 19.554959
+ },
+ {
+  "model": "specifications/ewd426/APTokenRing.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 9.890948
+ },
+ {
+  "model": "specifications/ewd840/APEWD840.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 7.649778
+ },
+ {
+  "model": "specifications/ewd840/APSyncTerminationDetection.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 7.037637
+ },
+ {
+  "model": "specifications/glowingRaccoon/APclean.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 5.119636
+ },
+ {
+  "model": "specifications/glowingRaccoon/APstages.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 5.512534
+ },
+ {
+  "model": "specifications/lamport_mutex/APLamportMutex.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 46.899958
+ },
+ {
+  "model": "specifications/nbacg_guer01/APnbacg_guer01.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 20.368652
+ },
+ {
+  "model": "specifications/spanning/APspanning.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 5.885892
+ },
+ {
+  "model": "specifications/tcp/APtcp.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 52.318911
+ },
+ {
+  "model": "specifications/transaction_commit/APTCommit.cfg",
+  "expected": "success",
+  "status": "passed",
+  "ok": true,
+  "summary": "No error found in executions of up to 5 steps.",
+  "duration_s": 5.434497
+ }
+]
