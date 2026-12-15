@@ -1,10 +1,4 @@
-"""Runs verification jobs in the background.
-
-For now jobs run inside the API process, limited to `max_concurrent_jobs` at
-a time; the rest wait as "queued". The next step is to move this into separate
-worker processes behind a queue (e.g. Redis), so the API stays responsive and
-workers can run on other (GPU) machines.
-"""
+"""Background execution of verification jobs with limited concurrency."""
 
 import logging
 import threading

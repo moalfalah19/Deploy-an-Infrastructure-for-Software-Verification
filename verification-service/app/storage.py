@@ -8,8 +8,6 @@ Each job gets its own folder:
         output.log    everything the verification tool printed
         work/         scratch space for the tool (state files, trace dumps)
 
-Plain files keep this easy to inspect and debug. A database (SQLite/PostgreSQL)
-can replace it later without changing the API.
 """
 
 import shutil
@@ -43,7 +41,7 @@ class JobStore:
         tmp = path.with_suffix(".tmp")
         with self._lock:
             tmp.write_text(job.model_dump_json(indent=2))
-            tmp.replace(path)  # atomic, so readers never see a half-written file
+            tmp.replace(path)  
 
     def get(self, job_id: str) -> Job | None:
         path = self.job_dir(job_id) / "job.json"
