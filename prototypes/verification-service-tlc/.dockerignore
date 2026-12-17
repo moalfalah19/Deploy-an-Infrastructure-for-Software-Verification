@@ -1,5 +1,0 @@
-# Only the TLA+ tools are needed to build the sandbox image.
-*
-!tools/tla2tools.jar
-!tools/CommunityModules-deps.jar
-!tools/tlaps/
