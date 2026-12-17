@@ -64,7 +64,7 @@ cd Deploy-an-Infrastructure-for-Software-Verification/verification-service
 **2. Install the Python packages**
 
 ```bash
-python3 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements-dev.txt
 ```
