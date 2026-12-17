@@ -49,8 +49,6 @@ Requirements:
 - Docker (on a Mac: Docker Desktop)
 - Git
 
-TLAPS is only built for x86-64 Linux. On an Apple Silicon Mac, Docker runs it
-through emulation, which works but is slower.
 
 ## How to run it
 
